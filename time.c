@@ -6,7 +6,7 @@
 /*   By: miokrako <miokrako@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/10 12:06:03 by miokrako          #+#    #+#             */
-/*   Updated: 2025/10/15 07:55:35 by miokrako         ###   ########.fr       */
+/*   Updated: 2025/10/21 10:59:18 by miokrako         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,10 +22,10 @@ long	timestamp_ms(void)
 
 void	ft_usleep(long ms, t_rules *rules)
 {
-	long long	start;
-	long long	now;
-	long long	elapsed;
-	long long	remain;
+	long	start;
+	long	now;
+	long	elapsed;
+	long	remain;
 
 	start = timestamp_ms();
 	while (1)
